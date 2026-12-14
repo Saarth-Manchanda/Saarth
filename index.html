@@ -108,6 +108,18 @@
             color: #FF6B00;
             font-weight: 700;
         }
+        @media (max-width: 767px) {
+            header nav.flex { width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 0; overflow-x: auto; }
+            header nav a[href] { white-space: nowrap; padding: 8px 2px; font-size: 11px; letter-spacing: 0; }
+            /* 16px stops iOS zooming in when a field is focused */
+            input, textarea { font-size: 16px !important; }
+            #terminalSubmit, #copyEmailBtn { min-height: 40px; flex-shrink: 0; }
+        }
+        @media (max-width: 379px) {
+            header nav a[href] { font-size: 9.5px; padding-left: 0; padding-right: 0; }
+            body header { padding-left: 8px; padding-right: 8px; }
+            .prompt-user { display: none; }
+        }
     </style>
 </head>
 <body class="relative min-h-full flex flex-col justify-between selection:bg-kousa-orange selection:text-black">
@@ -116,13 +128,13 @@
 
     <div class="relative z-10 flex flex-col min-h-screen">
 
-        <header class="sticky top-0 z-50 bg-kousa-bg/90 backdrop-blur-md border-b border-kousa-border px-4 py-3">
-            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+        <header class="sticky top-0 z-50 bg-kousa-bg/90 backdrop-blur-md border-b border-kousa-border px-4 py-2 md:py-3">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-1 md:gap-4">
                 
-                <a href="#" class="flex items-center space-x-2 text-lg font-bold tracking-wider hover:opacity-80 transition">
+                <a href="#" class="flex items-center space-x-2 text-sm md:text-lg whitespace-nowrap font-bold tracking-wider hover:opacity-80 transition">
                     <span class="bg-kousa-orange text-black px-2 py-0.5 text-xs font-black">KOUSA</span>
                     <span class="text-kousa-textMuted">//</span>
-                    <span class="text-white tracking-widest">[ SAARTH MANCHANDA ]</span>
+                    <span class="text-white md:tracking-widest">[ SAARTH MANCHANDA ]</span>
                 </a>
 
                 <nav class="flex flex-wrap items-center justify-center gap-2 sm:gap-6 text-xs sm:text-sm font-semibold tracking-wider">
@@ -158,14 +170,14 @@
                     </p>
                 </div>
 
-                <div class="flex flex-wrap gap-4 pt-2">
-                    <a href="#projects" class="bracket-btn px-6 py-3 border-2 border-kousa-orange text-kousa-orange font-bold text-sm uppercase tracking-wider bg-kousa-orangeDim">
+                <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:gap-4 pt-2">
+                    <a href="#projects" class="bracket-btn text-center px-6 py-3 border-2 border-kousa-orange text-kousa-orange font-bold text-sm uppercase tracking-wider bg-kousa-orangeDim">
                         [ VIEW PROJECTS ]
                     </a>
-                    <a href="#about" class="bracket-btn px-6 py-3 border border-kousa-borderLight text-kousa-textLight font-semibold text-sm uppercase tracking-wider bg-kousa-panel">
+                    <a href="#about" class="bracket-btn text-center px-6 py-3 border border-kousa-borderLight text-kousa-textLight font-semibold text-sm uppercase tracking-wider bg-kousa-panel">
                         [ ABOUT ME ]
                     </a>
-                    <a href="#contact" class="bracket-btn px-6 py-3 border border-kousa-border text-kousa-textMuted font-semibold text-sm uppercase tracking-wider hover:border-kousa-orange">
+                    <a href="#contact" class="bracket-btn text-center px-6 py-3 border border-kousa-border text-kousa-textMuted font-semibold text-sm uppercase tracking-wider hover:border-kousa-orange">
                         [ CONTACT ME ]
                     </a>
                 </div>
@@ -341,18 +353,58 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-                    <div class="bg-kousa-panel border-2 border-kousa-orange p-6 flex flex-col justify-between hover:glow-orange-border transition relative group">
+                    <div class="md:col-span-2 lg:col-span-3 bg-kousa-panel border-2 border-kousa-orange p-6 sm:p-8 flex flex-col justify-between hover:glow-orange-border transition relative group">
                         <div class="absolute -top-3 right-4 bg-kousa-orange text-black px-2 py-0.5 text-[10px] font-black uppercase tracking-wider">
                             FLAGSHIP REPO
                         </div>
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
                                 <span class="text-xs font-mono text-kousa-orange">// REPO_ID: 01</span>
+                                <i class="fa-solid fa-wand-magic-sparkles text-kousa-orange text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-3xl sm:text-4xl font-black text-white group-hover:text-kousa-orange transition">DEPOLISH</h3>
+                                <p class="text-sm font-semibold text-kousa-orange mt-1">
+                                    "Rewrites tidy, AI-looking code into a hand-written style"
+                                </p>
+                            </div>
+                            <p class="text-sm text-kousa-textMuted leading-relaxed max-w-4xl">
+                                A web app that uses Google Gemini to restyle code so it reads as less polished, while aiming to keep its behaviour the same. It has three intensity levels, 23 languages with auto-detect, a side-by-side editor, and accounts with saved code protected by Postgres row-level security. Plain HTML, CSS and JavaScript with no application server.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                <span class="px-2 py-0.5 bg-black border border-kousa-border text-[11px] text-kousa-orange font-mono">JavaScript</span>
+                                <span class="px-2 py-0.5 bg-black border border-kousa-border text-[11px] text-white font-mono">Gemini API</span>
+                                <span class="px-2 py-0.5 bg-black border border-kousa-border text-[11px] text-white font-mono">Neon Auth</span>
+                                <span class="px-2 py-0.5 bg-black border border-kousa-border text-[11px] text-white font-mono">Postgres + RLS</span>
+                                <span class="px-2 py-0.5 bg-black border border-kousa-border text-[11px] text-white font-mono">Tailwind CSS</span>
+                                <span class="px-2 py-0.5 bg-black border border-kousa-border text-[11px] text-white font-mono">Render</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-6 mt-6 border-t border-kousa-border flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex flex-wrap gap-3">
+                                <a href="https://depolish.onrender.com" target="_blank" rel="noopener noreferrer" class="bracket-btn text-xs font-bold px-4 py-2 border border-kousa-orange text-kousa-orange bg-kousa-orangeDim inline-flex items-center gap-2">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                    <span>[ LIVE SITE ]</span>
+                                </a>
+                                <a href="https://github.com/Saarth-Manchanda/Depolish" target="_blank" rel="noopener noreferrer" class="bracket-btn text-xs font-bold px-4 py-2 border border-kousa-borderLight text-kousa-textLight inline-flex items-center gap-2">
+                                    <i class="fa-brands fa-github"></i>
+                                    <span>[ VIEW REPO ]</span>
+                                </a>
+                            </div>
+                            <span class="text-[10px] text-kousa-textMuted font-mono">PUBLIC // MIT</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-kousa-panel border border-kousa-border p-6 flex flex-col justify-between hover:border-kousa-orange transition group">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-mono text-kousa-textMuted">// REPO_ID: 02</span>
                                 <i class="fa-solid fa-sticky-note text-kousa-orange text-xl"></i>
                             </div>
                             <div>
-                                <h3 class="text-2xl font-black text-white group-hover:text-kousa-orange transition">PORTANOTE</h3>
-                                <p class="text-xs font-semibold text-kousa-orange mt-1">
+                                <h3 class="text-xl font-bold text-white group-hover:text-kousa-orange transition">PORTANOTE</h3>
+                                <p class="text-xs font-semibold text-kousa-textMuted mt-1">
                                     "A lightweight notepad for sharing notes through simple URLs"
                                 </p>
                             </div>
@@ -368,7 +420,7 @@
                         </div>
 
                         <div class="pt-6 mt-4 border-t border-kousa-border flex items-center justify-between">
-                            <a href="https://github.com/Saarth-Manchanda/Portanote" target="_blank" rel="noopener noreferrer" class="bracket-btn text-xs font-bold px-4 py-2 border border-kousa-orange text-kousa-orange bg-kousa-orangeDim inline-flex items-center gap-2">
+                            <a href="https://github.com/Saarth-Manchanda/Portanote" target="_blank" rel="noopener noreferrer" class="bracket-btn text-xs font-bold px-4 py-2 border border-kousa-borderLight text-kousa-textLight inline-flex items-center gap-2">
                                 <i class="fa-brands fa-github"></i>
                                 <span>[ VIEW REPO ]</span>
                             </a>
@@ -379,7 +431,7 @@
                     <div class="bg-kousa-panel border border-kousa-border p-6 flex flex-col justify-between hover:border-kousa-orange transition group">
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
-                                <span class="text-xs font-mono text-kousa-textMuted">// REPO_ID: 02</span>
+                                <span class="text-xs font-mono text-kousa-textMuted">// REPO_ID: 03</span>
                                 <i class="fa-brands fa-discord text-kousa-orange text-xl"></i>
                             </div>
                             <div>
@@ -411,7 +463,7 @@
                     <div class="bg-kousa-panel border border-kousa-border p-6 flex flex-col justify-between hover:border-kousa-orange transition group">
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
-                                <span class="text-xs font-mono text-kousa-textMuted">// REPO_ID: 03</span>
+                                <span class="text-xs font-mono text-kousa-textMuted">// REPO_ID: 04</span>
                                 <i class="fa-solid fa-spider text-kousa-orange text-xl"></i>
                             </div>
                             <div>
@@ -463,7 +515,7 @@
                         </div>
                     </div>
 
-                    <div id="terminalOutput" class="p-4 sm:p-6 h-64 sm:h-80 overflow-y-auto space-y-3 text-xs sm:text-sm">
+                    <div id="terminalOutput" class="p-4 sm:p-6 h-80 overflow-y-auto break-words space-y-3 text-xs sm:text-sm">
                         <div class="text-kousa-textMuted">
                             Welcome to Saarth Manchanda's interactive CLI. System initialized successfully.<br>
                             Type <span class="text-kousa-orange font-bold">help</span> to view available system commands.
@@ -471,10 +523,10 @@
                     </div>
 
                     <div class="border-t border-kousa-border bg-kousa-panel/60 p-3 flex items-center space-x-2">
-                        <span class="text-kousa-orange font-bold text-xs sm:text-sm">saarth@kousa:~$</span>
+                        <span class="text-kousa-orange font-bold text-xs sm:text-sm shrink-0"><span class="prompt-user">saarth@kousa:</span>~$</span>
                         <input id="terminalInput" type="text" autocomplete="off" spellcheck="false" 
-                            class="flex-grow bg-transparent text-white focus:outline-none font-mono text-xs sm:text-sm"
-                            placeholder="Type command (e.g. bio, skills, portanote, joke)...">
+                            class="flex-grow min-w-0 bg-transparent text-white focus:outline-none font-mono text-xs sm:text-sm"
+                            placeholder="Type help...">
                         <button id="terminalSubmit" class="text-xs bg-kousa-orange text-black font-bold px-3 py-1 hover:bg-kousa-orangeHover">
                             EXECUTE
                         </button>
@@ -497,7 +549,7 @@
                         </p>
 
                         <div class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition">
-                            <div class="flex items-center space-x-3">
+                            <div class="flex items-center space-x-3 min-w-0 break-all">
                                 <i class="fa-solid fa-envelope text-kousa-orange text-xl"></i>
                                 <div>
                                     <div class="text-xs text-kousa-textMuted font-mono">// EMAIL ADDRESS</div>
@@ -511,7 +563,7 @@
 
                         <a href="https://github.com/Saarth-Manchanda" target="_blank" rel="noopener noreferrer" 
                            class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition group">
-                            <div class="flex items-center space-x-3">
+                            <div class="flex items-center space-x-3 min-w-0 break-all">
                                 <i class="fa-brands fa-github text-white text-xl group-hover:text-kousa-orange"></i>
                                 <div>
                                     <div class="text-xs text-kousa-textMuted font-mono">// GITHUB PROFILE</div>
@@ -523,7 +575,7 @@
 
                         <a href="https://www.linkedin.com/in/saarth-manchanda-88303b443/" target="_blank" rel="noopener noreferrer" 
                            class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition group">
-                            <div class="flex items-center space-x-3">
+                            <div class="flex items-center space-x-3 min-w-0 break-all">
                                 <i class="fa-brands fa-linkedin text-blue-400 text-xl group-hover:text-kousa-orange"></i>
                                 <div>
                                     <div class="text-xs text-kousa-textMuted font-mono">// LINKEDIN</div>
@@ -535,7 +587,7 @@
 
                         <a href="https://reddit.com/user/Saarth-Manchanda" target="_blank" rel="noopener noreferrer" 
                            class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition group">
-                            <div class="flex items-center space-x-3">
+                            <div class="flex items-center space-x-3 min-w-0 break-all">
                                 <i class="fa-brands fa-reddit-alien text-orange-500 text-xl group-hover:text-kousa-orange"></i>
                                 <div>
                                     <div class="text-xs text-kousa-textMuted font-mono">// REDDIT</div>
@@ -696,6 +748,7 @@
         }, { passive: true });
 
         window.addEventListener('resize', () => {
+            if (window.innerWidth === width && Math.abs(window.innerHeight - height) < 120) return;
             width = canvas.width = window.innerWidth;
             height = canvas.height = window.innerHeight;
             initCanvasDots();
@@ -713,7 +766,8 @@
   - <span class="text-kousa-orange">bio</span>        : Who is Saarth Manchanda?<br>
   - <span class="text-kousa-orange">skills</span>     : Core programming skills & stack<br>
   - <span class="text-kousa-orange">projects</span>   : Featured repository highlights<br>
-  - <span class="text-kousa-orange">portanote</span>  : Details on PortaNote flagship project<br>
+  - <span class="text-kousa-orange">depolish</span>   : Details on Depolish flagship project<br>
+  - <span class="text-kousa-orange">portanote</span>  : Details on PortaNote project<br>
   - <span class="text-kousa-orange">contact</span>   : Socials & communication links<br>
   - <span class="text-kousa-orange">joke</span>      : Fetch random developer humor<br>
   - <span class="text-kousa-orange">sudo</span>      : Execute root administrative access<br>
@@ -727,11 +781,18 @@ BACKEND   : Python, Flask, FastAPI, Automation<br>
 DATABASES : PostgreSQL, MySQL<br>
 UTILITIES : Git, GitHub, Linux/Windows Scripting, Vercel, Netlify`,
 
-            'projects': `1. PORTANOTE - Simple URL-based note sharing notepad app.<br>
-2. DISCORD BOT FRAMEWORK - Asynchronous bot for server workflow.<br>
-3. WEB SCRAPER - Automated Python data extraction engine.`,
+            'projects': `1. DEPOLISH - Restyles AI-looking code into a hand-written style.<br>
+2. PORTANOTE - Simple URL-based note sharing notepad app.<br>
+3. DISCORD BOT FRAMEWORK - Asynchronous bot for server workflow.<br>
+4. WEB SCRAPER - Automated Python data extraction engine.`,
 
-            'portanote': `PORTANOTE // Flagship Project<br>
+            'depolish': `DEPOLISH // Flagship Project<br>
+  Tagline: Rewrites tidy, AI-looking code into a hand-written style.<br>
+  Tech Stack: JavaScript, Gemini API, Neon, Render.<br>
+  Live: <a href="https://depolish.onrender.com" target="_blank" rel="noopener noreferrer" class="text-kousa-orange underline">https://depolish.onrender.com</a><br>
+  GitHub: <a href="https://github.com/Saarth-Manchanda/Depolish" target="_blank" rel="noopener noreferrer" class="text-kousa-orange underline">https://github.com/Saarth-Manchanda/Depolish</a>`,
+
+            'portanote': `PORTANOTE // Web App<br>
   Tagline: A lightweight notepad for sharing notes through simple URLs.<br>
   Tech Stack: Python, Flask, HTML/CSS.<br>
   GitHub: <a href="https://github.com/Saarth-Manchanda/Portanote" target="_blank" class="text-kousa-orange underline">https://github.com/Saarth-Manchanda/Portanote</a>`,
@@ -773,7 +834,7 @@ Reddit: u/Saarth-Manchanda`,
             let cmd = rawCmd.toLowerCase();
             
             let userLine = document.createElement('div');
-            userLine.className = 'text-white font-bold';
+            userLine.className = 'text-white font-bold break-all';
             userLine.innerHTML = `<span class="text-kousa-orange">saarth@kousa:~$</span> ${rawCmd}`;
             terminalOutput.appendChild(userLine);
 
