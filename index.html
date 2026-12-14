@@ -4,13 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KOUSA // Saarth Manchanda - Python Developer</title>
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: JetBrains Mono & Fira Code -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <script>
@@ -41,7 +38,7 @@
 
     <style>
         * {
-            border-radius: 0 !important; /* Enforce ultra-sharp industrial corners */
+            border-radius: 0 !important;
             box-sizing: border-box;
         }
 
@@ -52,7 +49,6 @@
             overflow-x: hidden;
         }
 
-        /* Canvas fixed background setup */
         #dotCanvas {
             position: fixed;
             top: 0;
@@ -63,7 +59,6 @@
             pointer-events: none;
         }
 
-        /* Custom scrollbar for sci-fi terminal feel */
         ::-webkit-scrollbar {
             width: 6px;
             height: 6px;
@@ -79,7 +74,6 @@
             background: #FF8533;
         }
 
-        /* Glowing text & box utility classes */
         .glow-orange-text {
             text-shadow: 0 0 10px rgba(255, 107, 0, 0.5);
         }
@@ -96,7 +90,6 @@
             box-shadow: 0 0 15px rgba(255, 107, 0, 0.4);
         }
 
-        /* Terminal cursor animation */
         .terminal-cursor {
             display: inline-block;
             width: 8px;
@@ -119,24 +112,19 @@
 </head>
 <body class="relative min-h-full flex flex-col justify-between selection:bg-kousa-orange selection:text-black">
 
-    <!-- CANVAS BACKGROUND LAYER -->
     <canvas id="dotCanvas"></canvas>
 
-    <!-- UI WRAPPER OVERLAY -->
     <div class="relative z-10 flex flex-col min-h-screen">
 
-        <!-- SYSTEM HEADER / NAV -->
         <header class="sticky top-0 z-50 bg-kousa-bg/90 backdrop-blur-md border-b border-kousa-border px-4 py-3">
             <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
                 
-                <!-- BRANDING -->
                 <a href="#" class="flex items-center space-x-2 text-lg font-bold tracking-wider hover:opacity-80 transition">
                     <span class="bg-kousa-orange text-black px-2 py-0.5 text-xs font-black">KOUSA</span>
                     <span class="text-kousa-textMuted">//</span>
                     <span class="text-white tracking-widest">[ SAARTH MANCHANDA ]</span>
                 </a>
 
-                <!-- NAV LINKS -->
                 <nav class="flex flex-wrap items-center justify-center gap-2 sm:gap-6 text-xs sm:text-sm font-semibold tracking-wider">
                     <a href="#about" class="text-kousa-textMuted hover:text-kousa-orange transition py-1">[ ABOUT ]</a>
                     <a href="#skills" class="text-kousa-textMuted hover:text-kousa-orange transition py-1">[ SKILLS ]</a>
@@ -145,7 +133,6 @@
                     <a href="#contact" class="text-kousa-textMuted hover:text-kousa-orange transition py-1">[ CONTACT ]</a>
                 </nav>
 
-                <!-- STATUS INDICATOR -->
                 <div class="hidden lg:flex items-center space-x-2 text-xs border border-kousa-border px-3 py-1 bg-kousa-panel">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                     <span class="text-kousa-textMuted font-mono">STATUS: ACTIVE / PUNE ➔ DELHI</span>
@@ -153,18 +140,14 @@
             </div>
         </header>
 
-        <!-- MAIN CONTENT CONTAINER -->
         <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-16 sm:space-y-24">
 
-            <!-- HERO SECTION -->
             <section class="pt-8 sm:pt-14 space-y-8 border-b border-kousa-border pb-16">
-                <!-- Retro Tagline Header -->
                 <div class="inline-flex items-center gap-2 border border-kousa-border bg-kousa-panel/80 px-3 py-1 text-xs sm:text-sm text-kousa-orange font-mono">
                     <i class="fa-solid me-1 fa-terminal"></i>
                     <span>Ctrl + Alt + Defeat the impossible.</span>
                 </div>
 
-                <!-- Big Headline -->
                 <div class="space-y-4">
                     <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white uppercase tracking-tight leading-tight">
                         PYTHON DEVELOPER <br>
@@ -175,7 +158,6 @@
                     </p>
                 </div>
 
-                <!-- Action CTAs -->
                 <div class="flex flex-wrap gap-4 pt-2">
                     <a href="#projects" class="bracket-btn px-6 py-3 border-2 border-kousa-orange text-kousa-orange font-bold text-sm uppercase tracking-wider bg-kousa-orangeDim">
                         [ VIEW PROJECTS ]
@@ -188,7 +170,6 @@
                     </a>
                 </div>
 
-                <!-- Metrics Grid -->
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6">
                     <div class="bg-kousa-panel border border-kousa-border p-4 hover:border-kousa-orange transition">
                         <div class="text-2xl sm:text-3xl font-extrabold text-white font-mono">3+ YEARS</div>
@@ -209,8 +190,6 @@
                 </div>
             </section>
 
-
-            <!-- ABOUT ME SECTION -->
             <section id="about" class="space-y-6 scroll-mt-24">
                 <div class="flex items-center space-x-3">
                     <span class="comment-tag text-xl">//</span>
@@ -219,7 +198,6 @@
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                    <!-- Bio Narrative Paragraphs -->
                     <div class="lg:col-span-2 space-y-6 bg-kousa-panel border border-kousa-border p-6 sm:p-8">
                         <div class="space-y-4 text-kousa-textLight text-sm sm:text-base leading-relaxed">
                             <p class="border-l-2 border-kousa-orange pl-4">
@@ -237,9 +215,7 @@
                         </div>
                     </div>
 
-                    <!-- Side System Notice & Bio Cards -->
                     <div class="space-y-6">
-                        <!-- Location & Info Card -->
                         <div class="bg-kousa-card border border-kousa-border p-5 space-y-3">
                             <div class="text-xs font-bold text-kousa-orange uppercase tracking-widest">// ARCHIVE DETAILS</div>
                             <ul class="text-xs space-y-2 text-kousa-textMuted">
@@ -262,7 +238,6 @@
                             </ul>
                         </div>
 
-                        <!-- Humorous Dev Notice -->
                         <div class="bg-kousa-panel border border-dashed border-kousa-orange/50 p-5 space-y-2">
                             <div class="text-xs font-bold text-kousa-orange flex items-center gap-2">
                                 <i class="fa-solid fa-triangle-exclamation"></i>
@@ -276,8 +251,6 @@
                 </div>
             </section>
 
-
-            <!-- CORE SKILLS & TECH STACK -->
             <section id="skills" class="space-y-6 scroll-mt-24">
                 <div class="flex items-center space-x-3">
                     <span class="comment-tag text-xl">//</span>
@@ -287,7 +260,6 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-                    <!-- FRONTEND -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 hover:border-kousa-orange transition group">
                         <div class="flex items-center space-x-2 border-b border-kousa-border pb-3 mb-4">
                             <i class="fa-solid fa-code text-kousa-orange"></i>
@@ -302,7 +274,6 @@
                         </div>
                     </div>
 
-                    <!-- BACKEND -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 hover:border-kousa-orange transition group">
                         <div class="flex items-center space-x-2 border-b border-kousa-border pb-3 mb-4">
                             <i class="fa-brands fa-python text-kousa-orange"></i>
@@ -317,7 +288,6 @@
                         </div>
                     </div>
 
-                    <!-- DATABASES & STORAGE -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 hover:border-kousa-orange transition group">
                         <div class="flex items-center space-x-2 border-b border-kousa-border pb-3 mb-4">
                             <i class="fa-solid fa-database text-kousa-orange"></i>
@@ -331,7 +301,6 @@
                         </div>
                     </div>
 
-                    <!-- DEVOPS & UTILITIES -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 hover:border-kousa-orange transition group">
                         <div class="flex items-center space-x-2 border-b border-kousa-border pb-3 mb-4">
                             <i class="fa-solid fa-terminal text-kousa-orange"></i>
@@ -346,7 +315,6 @@
                         </div>
                     </div>
 
-                    <!-- SPECIALIZATIONS -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 hover:border-kousa-orange transition group lg:col-span-2">
                         <div class="flex items-center space-x-2 border-b border-kousa-border pb-3 mb-4">
                             <i class="fa-solid fa-gears text-kousa-orange"></i>
@@ -364,8 +332,6 @@
                 </div>
             </section>
 
-
-            <!-- FEATURED PROJECTS SECTION -->
             <section id="projects" class="space-y-6 scroll-mt-24">
                 <div class="flex items-center space-x-3">
                     <span class="comment-tag text-xl">//</span>
@@ -375,7 +341,6 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-                    <!-- PROJECT 1: PORTANOTE (Highlighted Main Project) -->
                     <div class="bg-kousa-panel border-2 border-kousa-orange p-6 flex flex-col justify-between hover:glow-orange-border transition relative group">
                         <div class="absolute -top-3 right-4 bg-kousa-orange text-black px-2 py-0.5 text-[10px] font-black uppercase tracking-wider">
                             FLAGSHIP REPO
@@ -411,7 +376,6 @@
                         </div>
                     </div>
 
-                    <!-- PROJECT 2: DISCORD AUTOMATION BOT FRAMEWORK -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 flex flex-col justify-between hover:border-kousa-orange transition group">
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
@@ -444,7 +408,6 @@
                         </div>
                     </div>
 
-                    <!-- PROJECT 3: WEB SCRAPER & DATA PIPELINE -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 flex flex-col justify-between hover:border-kousa-orange transition group">
                         <div class="space-y-4">
                             <div class="flex items-center justify-between">
@@ -480,8 +443,6 @@
                 </div>
             </section>
 
-
-            <!-- INTERACTIVE RETRO TERMINAL (CLI PORTAL) -->
             <section id="terminal" class="space-y-6 scroll-mt-24">
                 <div class="flex items-center space-x-3">
                     <span class="comment-tag text-xl">//</span>
@@ -489,9 +450,7 @@
                     <div class="flex-grow border-b border-kousa-border"></div>
                 </div>
 
-                <!-- Terminal Box Window -->
                 <div class="bg-black border-2 border-kousa-border font-mono shadow-2xl overflow-hidden">
-                    <!-- Terminal Top Header Bar -->
                     <div class="bg-kousa-panel border-b border-kousa-border px-4 py-2 flex items-center justify-between text-xs">
                         <div class="flex items-center space-x-2">
                             <span class="w-3 h-3 bg-red-500/80 inline-block"></span>
@@ -504,7 +463,6 @@
                         </div>
                     </div>
 
-                    <!-- Terminal Output Scroll Area -->
                     <div id="terminalOutput" class="p-4 sm:p-6 h-64 sm:h-80 overflow-y-auto space-y-3 text-xs sm:text-sm">
                         <div class="text-kousa-textMuted">
                             Welcome to Saarth Manchanda's interactive CLI. System initialized successfully.<br>
@@ -512,7 +470,6 @@
                         </div>
                     </div>
 
-                    <!-- Terminal Prompt Input -->
                     <div class="border-t border-kousa-border bg-kousa-panel/60 p-3 flex items-center space-x-2">
                         <span class="text-kousa-orange font-bold text-xs sm:text-sm">saarth@kousa:~$</span>
                         <input id="terminalInput" type="text" autocomplete="off" spellcheck="false" 
@@ -525,8 +482,6 @@
                 </div>
             </section>
 
-
-            <!-- CONTACT & LINKS SECTION -->
             <section id="contact" class="space-y-6 scroll-mt-24">
                 <div class="flex items-center space-x-3">
                     <span class="comment-tag text-xl">//</span>
@@ -536,13 +491,11 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-                    <!-- Direct Reach Cards -->
                     <div class="space-y-4">
                         <p class="text-sm text-kousa-textMuted">
                             Whether you want to discuss an open-source collaboration, hire for freelance/internships/full-time work, or just talk tech and Python—reach out on any channel below!
                         </p>
 
-                        <!-- EMAIL COPY CARD -->
                         <div class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition">
                             <div class="flex items-center space-x-3">
                                 <i class="fa-solid fa-envelope text-kousa-orange text-xl"></i>
@@ -556,7 +509,6 @@
                             </button>
                         </div>
 
-                        <!-- GITHUB LINK -->
                         <a href="https://github.com/Saarth-Manchanda" target="_blank" rel="noopener noreferrer" 
                            class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition group">
                             <div class="flex items-center space-x-3">
@@ -569,7 +521,6 @@
                             <span class="text-xs text-kousa-orange font-bold">[ OPEN ↗ ]</span>
                         </a>
 
-                        <!-- LINKEDIN LINK -->
                         <a href="https://www.linkedin.com/in/saarth-manchanda-88303b443/" target="_blank" rel="noopener noreferrer" 
                            class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition group">
                             <div class="flex items-center space-x-3">
@@ -582,7 +533,6 @@
                             <span class="text-xs text-kousa-orange font-bold">[ OPEN ↗ ]</span>
                         </a>
 
-                        <!-- REDDIT LINK -->
                         <a href="https://reddit.com/user/Saarth-Manchanda" target="_blank" rel="noopener noreferrer" 
                            class="bg-kousa-panel border border-kousa-border p-4 flex items-center justify-between hover:border-kousa-orange transition group">
                             <div class="flex items-center space-x-3">
@@ -596,7 +546,6 @@
                         </a>
                     </div>
 
-                    <!-- QUICK SIMULATED DISPATCH FORM -->
                     <div class="bg-kousa-panel border border-kousa-border p-6 space-y-4">
                         <div class="border-b border-kousa-border pb-2">
                             <h3 class="font-bold text-white text-sm uppercase tracking-wider">// TRANSMIT QUICK MESSAGE</h3>
@@ -630,7 +579,6 @@
 
         </main>
 
-        <!-- FOOTER SECTION -->
         <footer class="mt-20 border-t border-kousa-border bg-black py-8 px-4 text-xs font-mono">
             <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
                 <div class="text-kousa-textMuted text-center sm:text-left">
@@ -646,23 +594,18 @@
 
     </div>
 
-    <!-- JAVASCRIPT LOGIC -->
     <script>
-        // -------------------------------------------------------------
-        // 1. INTERACTIVE DOT MATRIX CANVAS (CRITICALLY DAMPED PHYSICS)
-        // -------------------------------------------------------------
         const canvas = document.getElementById('dotCanvas');
         const ctx = canvas.getContext('2d');
 
         let width = canvas.width = window.innerWidth;
         let height = canvas.height = window.innerHeight;
 
-        // Repulsion physics parameters
-        const DOT_SPACING = 30; // Grid resolution
+        const DOT_SPACING = 30;
         const DOT_RADIUS = 1.5;
-        const REPEL_RADIUS = 120; // Mouse influence radius
-        const STIFFNESS = 0.08;   // Critically damped spring back
-        const DAMPING = 0.75;     // Friction dampener (prevents springy oscillation)
+        const REPEL_RADIUS = 120;
+        const STIFFNESS = 0.08;
+        const DAMPING = 0.75;
 
         let dots = [];
         let mouse = { x: -9999, y: -9999, targetX: -9999, targetY: -9999 };
@@ -678,12 +621,10 @@
             }
 
             update() {
-                // Distance to cursor
                 const dx = mouse.x - this.x;
                 const dy = mouse.y - this.y;
                 const dist = Math.sqrt(dx * dx + dy * dy);
 
-                // Repulsion force away from cursor
                 if (dist < REPEL_RADIUS && dist > 0) {
                     const force = (1 - dist / REPEL_RADIUS) * 6;
                     const angle = Math.atan2(dy, dx);
@@ -691,7 +632,6 @@
                     this.vy -= Math.sin(angle) * force;
                 }
 
-                // Critically damped return to baseline position
                 const homeDx = this.baseX - this.x;
                 const homeDy = this.baseY - this.y;
 
@@ -738,7 +678,6 @@
             requestAnimationFrame(animateDots);
         }
 
-        // Mouse & Touch events
         window.addEventListener('mousemove', (e) => {
             mouse.x = e.clientX;
             mouse.y = e.clientY;
@@ -762,14 +701,9 @@
             initCanvasDots();
         });
 
-        // Initialize grid & start frame loop
         initCanvasDots();
         animateDots();
 
-
-        // -------------------------------------------------------------
-        // 2. RETRO CLI TERMINAL INTERACTION
-        // -------------------------------------------------------------
         const terminalInput = document.getElementById('terminalInput');
         const terminalOutput = document.getElementById('terminalOutput');
         const terminalSubmit = document.getElementById('terminalSubmit');
@@ -814,36 +748,67 @@ Reddit: u/Saarth-Manchanda`,
                     "A Python script walks into a bar: 'Import double_shot_espresso'.",
                     "Why was the JavaScript developer sad? Because he didn't Null how to React."
                 ];
-                return jokes[Math.floor(Math.random() * jokes.length)];
+                let randomVal = Math.random() * jokes.length;
+                let index = Math.floor(randomVal);
+                let selectedJoke = jokes[index];
+                let isReady = true;
+                if (isReady == true) {
+                    return selectedJoke;
+                } else {
+                    return jokes[0];
+                }
             },
 
             'sudo': 'Nice try! Permission denied: User KOUSA is not in the sudoers file. This incident will be reported.'
         };
 
         function processCommand() {
-            const rawCmd = terminalInput.value.trim();
-            if (!rawCmd) return;
+            let rawCmd = terminalInput.value.trim();
+            let hasCommand = false;
+            if (rawCmd != "") {
+                hasCommand = true;
+            }
+            if (hasCommand == false) return;
 
-            const cmd = rawCmd.toLowerCase();
+            let cmd = rawCmd.toLowerCase();
             
-            // Print user command line
-            const userLine = document.createElement('div');
+            let userLine = document.createElement('div');
             userLine.className = 'text-white font-bold';
             userLine.innerHTML = `<span class="text-kousa-orange">saarth@kousa:~$</span> ${rawCmd}`;
             terminalOutput.appendChild(userLine);
 
+            let isClear = false;
             if (cmd === 'clear') {
+                isClear = true;
+            }
+
+            if (isClear == true) {
                 terminalOutput.innerHTML = '';
-            } else if (commands[cmd]) {
-                const responseLine = document.createElement('div');
-                responseLine.className = 'text-kousa-textMuted pl-4 border-l border-kousa-orange/40 my-1';
-                responseLine.innerHTML = typeof commands[cmd] === 'function' ? commands[cmd]() : commands[cmd];
-                terminalOutput.appendChild(responseLine);
             } else {
-                const errorLine = document.createElement('div');
-                errorLine.className = 'text-red-400 pl-4 border-l border-red-500/40 my-1';
-                errorLine.innerHTML = `Command not recognized: '${rawCmd}'. Type <span class="text-kousa-orange">help</span> for command list.`;
-                terminalOutput.appendChild(errorLine);
+                let hasKey = false;
+                if (commands[cmd]) {
+                    hasKey = true;
+                }
+                if (hasKey == true) {
+                    let responseLine = document.createElement('div');
+                    responseLine.className = 'text-kousa-textMuted pl-4 border-l border-kousa-orange/40 my-1';
+                    let cmdResult = commands[cmd];
+                    let isFunction = false;
+                    if (typeof cmdResult === 'function') {
+                        isFunction = true;
+                    }
+                    if (isFunction == true) {
+                        responseLine.innerHTML = cmdResult();
+                    } else {
+                        responseLine.innerHTML = cmdResult;
+                    }
+                    terminalOutput.appendChild(responseLine);
+                } else {
+                    let errorLine = document.createElement('div');
+                    errorLine.className = 'text-red-400 pl-4 border-l border-red-500/40 my-1';
+                    errorLine.innerHTML = `Command not recognized: '${rawCmd}'. Type <span class="text-kousa-orange">help</span> for command list.`;
+                    terminalOutput.appendChild(errorLine);
+                }
             }
 
             terminalInput.value = '';
@@ -851,26 +816,28 @@ Reddit: u/Saarth-Manchanda`,
         }
 
         terminalInput.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter') processCommand();
+            let isEnter = false;
+            if (e.key === 'Enter') {
+                isEnter = true;
+            }
+            if (isEnter == true) {
+                processCommand();
+            }
         });
         terminalSubmit.addEventListener('click', processCommand);
 
-
-        // -------------------------------------------------------------
-        // 3. COPY EMAIL FUNCTIONALITY
-        // -------------------------------------------------------------
         const copyEmailBtn = document.getElementById('copyEmailBtn');
         const emailText = document.getElementById('emailText').innerText;
 
         copyEmailBtn.addEventListener('click', () => {
-            const tempInput = document.createElement('input');
+            let tempInput = document.createElement('input');
             tempInput.value = emailText;
             document.body.appendChild(tempInput);
             tempInput.select();
             document.execCommand('copy');
             document.body.removeChild(tempInput);
 
-            const origText = copyEmailBtn.innerText;
+            let origText = copyEmailBtn.innerText;
             copyEmailBtn.innerText = '[ COPIED! ]';
             copyEmailBtn.classList.add('bg-kousa-orange', 'text-black');
             
@@ -880,16 +847,19 @@ Reddit: u/Saarth-Manchanda`,
             }, 2000);
         });
 
-
-        // -------------------------------------------------------------
-        // 4. CONTACT FORM SIMULATION
-        // -------------------------------------------------------------
         function simulateSendMessage() {
-            const formStatus = document.getElementById('formStatus');
-            formStatus.classList.remove('hidden');
+            let formStatus = document.getElementById('formStatus');
+            let showStatus = true;
+            if (showStatus == true) {
+                formStatus.classList.remove('hidden');
+            }
 
             setTimeout(() => {
-                window.location.href = `mailto:saarth.munch@gmail.com?subject=Contact%20Inquiry%20via%20Portfolio`;
+                let mailtoLink = `mailto:saarth.munch@gmail.com?subject=Contact%20Inquiry%20via%20Portfolio`;
+                let doRedirect = true;
+                if (doRedirect == true) {
+                    window.location.href = mailtoLink;
+                }
             }, 1000);
         }
     </script>
